@@ -25,7 +25,7 @@ your instrument, you can use it better, that means in a **_creative_** way, in a
 
 However, **Aida DSP project** isn't only about hardware, is about community of enthusiasts, is about exchanging knowledge in the audio realm. 
 
-We want to turn musicians and audio engineers in **_makers_**
+We want to turn musicians and audio engineers in **_makers_**.
 
 Re-evolution of audio technology has begun! ;) 
 
