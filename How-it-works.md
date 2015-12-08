@@ -20,10 +20,9 @@ Sigma Studio, an IDE which features graphical programming.
 
 ![Sigma Studio's worksheet](https://github.com/AidaDSP/AidaDSP/blob/master/Images/sigma_studio.jpg)
 
-This procedure is similar to many existing graphical programming enviroments such as MAX/Msp for example. The difference
-is that at compiling time assembler code is generated that runs into DSP hardware, increasing performance. 
+This procedure is similar to many existing graphical programming enviroments such as **Max/MSP** for example. The difference is that at compiling time assembler code is generated that runs into DSP hardware, increasing performance. 
 
-For going deeper in Sigma Studio usage, please read the appropriate chapter here. 
+For going deeper in Sigma Studio usage, please read the appropriate chapter [here](https://github.com/AidaDSP/AidaDSP/wiki/Sigma-Studio). 
 
 When the programmer has finished his audio algorithm then he need a way to download it to DSP. In Sigma Studio
 there is a menu utility called _export system files_ that saves on your computer an .xml file with the name
@@ -72,7 +71,7 @@ The first function is called to configure _RESET_ and _SBOOT_ pins as well as I2
 also _ENCODER_ interrupts are configured: this generally change from board to board but with AidaDSP API
 programmer doen't have to take care of. 
 
-The second function, `program_download`, is called after _RESET_ signal_ goes high: its purpose's to 
+The second function, `program_download`, is called after _RESET_ signal goes _high_: its purpose's to 
 download the DSP program previously developed in Sigma Studio to DSP _everytime_ board is powered or after a reset.
 At the time of writing, the DSP program is saved in microcontroller's _flash_ memory.  
 
