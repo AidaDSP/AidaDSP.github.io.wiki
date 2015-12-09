@@ -27,7 +27,9 @@ However, **Aida DSP project** isn't only about hardware, is about community of e
 
 We want to turn musicians and audio engineers in **_makers_**.
 
-Re-evolution of audio technology has begun! ;) 
+Re-evolution of audio technology has just begun! ;) 
+
+![Oscilloscope](https://github.com/AidaDSP/AidaDSP/blob/master/Images/oscilloscope1.jpg)
 
 
 
