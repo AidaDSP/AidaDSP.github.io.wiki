@@ -6,7 +6,7 @@
 
 > **Marc St Pierre** (_Aida DSP project's fan_)
 
-**Aida DSP project** is very ambitious: so let's take some time to explain it. We all think music is one of the most popular forms of art. To produce music you need hardware: let it be an instrument or an amplifier, you buy it, start to use it, study it, and then you came out with your own _creative_ interpretation. 
+**Aida DSP project** is very ambitious: let's take some time to explain it. We all think music is one of the most popular forms of art. To produce music you need hardware: let it be an instrument or an amplifier, you buy it, start to use it, study it, and then you came out with your own _creative_ interpretation. 
 
 Today many vendors produce music related gear and customers are bombarded by all type of marketing techniques. Since sound and music tastes are different from person to person, a typical marketing technique would be to let _big names_ use their
 gear so that customer is induced in thinking: if this _big name_ use it, it should be awesome sounding.
