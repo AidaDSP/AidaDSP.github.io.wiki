@@ -31,7 +31,7 @@ library some _processing blocks_ or _cells_. These _cells_ are for example an **
 Every _cell_ has its own _address_ giving the microcontroller the possibility of modifying _cell_ parameters while audio
 algorithm is running (i.e. DSP program).
 
-Aida DSP's software application developer had coded a Java utility called AidaDSPHeaderFileGenerator: this program
+Aida DSP's software application developer had coded a Java utility called **AidaDSPHeaderFileGenerator**: this program
 is a tool which converts .xml Sigma Studio files in header file ready to be included in a microcontroller code and
 called AidaFW.h
 
