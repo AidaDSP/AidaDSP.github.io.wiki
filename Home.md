@@ -1,4 +1,4 @@
-# Welcome to the AidaDSP wiki!
+# Welcome to the Aida DSP wiki!
 
 1. Introduction
  1. [Aida DSP "La Prima"](https://github.com/AidaDSP/AidaDSP/wiki/Aida-DSP-%22La-Prima%22)
