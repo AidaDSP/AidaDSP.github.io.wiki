@@ -22,7 +22,7 @@ Sigma Studio, an IDE which features graphical programming.
 
 This procedure is similar to many existing graphical programming enviroments such as **Max/MSP** for example. The difference is that at compiling time assembler code is generated that runs into DSP hardware, increasing performance. 
 
-For going deeper in Sigma Studio usage, please read the appropriate chapter [here](https://github.com/AidaDSP/AidaDSP/wiki/Sigma-Studio). 
+For going deeper in Sigma Studio usage, please read the appropriate chapter [here](https://github.com/AidaDSP/AidaDSP/wiki/Sigma-Studio-Programming). 
 
 When the programmer has finished his audio algorithm then he need a way to download it to DSP. In Sigma Studio
 there is a menu utility called _export system files_ that saves on your computer an .xml file with the name
