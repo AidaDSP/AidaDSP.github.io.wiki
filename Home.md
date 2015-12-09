@@ -1,16 +1,6 @@
 # Welcome to the AidaDSP wiki!
 
-<ol>
-  <li>list item A1
-    <ol>
-      <li>list item B1</li>
-      <li>list item B2</li>
-    </ol>continuing list item A1
-  </li>
-  <li>list item A2</li>
-</ol>
-
-1. element one
-2. element two
- 1. 1st sub element two
- 2. 2nd sub element two
+1. Introduction
+ 1. [Aida DSP "La Prima"](https://github.com/AidaDSP/AidaDSP/wiki/Aida-DSP-%22La-Prima%22)
+ 2. [How it works](https://github.com/AidaDSP/AidaDSP/wiki/How-it-works)
+2. [Sigma Studio Programming](https://github.com/AidaDSP/AidaDSP/wiki/Sigma-Studio-Programming)
