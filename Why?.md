@@ -29,7 +29,7 @@ We want to turn musicians and audio engineers in **_makers_**.
 
 Re-evolution of audio technology has just begun! ;) 
 
-The Aida DSP Team
+**_The Aida DSP Team_**
 
 ![Oscilloscope](https://github.com/AidaDSP/AidaDSP/blob/master/Images/oscilloscope1.jpg)
 
