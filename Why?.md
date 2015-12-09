@@ -14,7 +14,7 @@ gear so that customer is induced in thinking: if this _big name_ use it, it shou
 I think instead the best of all instruments is the one you've built. Ask **_Bryan May_** ! :)
 
 Apart from marketing techniques, I've found this statement to be very true in many situations: you _do_ well with tools
-you _know_ well. What kind of audio gear you know better than the one you've built by yourself?
+you _know_ well. What kind of audio gear you know better than the one you've built by **yourself**?
  
 It may sound a bit extreme, but today many people in music industry build their custom audio gear. If you know
 your instrument, you can use it better, that means in a **_creative_** way, in a way no one other will use it. Art is also a matter of being **_different_**, **_irreplaceable_**. 
