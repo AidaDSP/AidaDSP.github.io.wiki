@@ -21,7 +21,7 @@ you _know_ well. What kind of audio gear you know better than the one you've bui
 It may sound a bit extreme, but today many people in music industry build their custom audio gear. If you know
 your instrument, you can use it better, that means in a **_creative_** way, in a way no one other will use it. Art is also a matter of being **_different_**, **_irreplaceable_**. 
 
-**Aida DSP _La Prima_** is and electronic board capable of processing audio at top quality, and it's opensource. At the time of writing, this is the reference audio platform for the Aida DSP project's users, which can exchange projects and applications, as well as learn the art of **_sound processing_**. 
+**Aida DSP _La Prima_** is and electronic board capable of processing audio at top quality, and it's opensource. At the time of writing, this is the reference audio platform for the Aida DSP project's users, which can share projects and applications, as well as learn the art of **_sound processing_**. 
 
 However, **Aida DSP project** isn't only about hardware, is about community of enthusiasts, is about exchanging knowledge in the audio realm. 
 
