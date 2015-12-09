@@ -4,7 +4,7 @@
 
 > Together, we can create a future where aspiring musicians don’t have to pay thousands of dollars to make music. We both understand that it’s fundamentally unfair to place a markup on creativity...
 
-> **Marc St Pierre**
+> **Marc St Pierre** (_Aida DSP project's fan_)
 
 **Aida DSP project** is very ambitious: we both think music is one of the most popular forms of art. To produce music
 you need hardware: let it be an instrument or an amplifier, you buy it, start to use it, study it, and then
