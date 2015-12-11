@@ -10,7 +10,7 @@ All the Aida DSP boards are equipped with a rotative **Encoder** with incorporat
 
 More Hardware infomations in the always updated [Hardware Info Page](https://github.com/AidaDSP/AidaDSP/blob/master/Hardware/Readme.md) 
 
-In addition to the board, user have access to an **_open source library_** compatible with Arduino and Energia enviroments
-that simplify DSP control from these platforms. 
+In addition to the board, user have access to an **_Open Source Library_** compatible with Arduino and Energia enviroments
+that simplify DSP control from these platforms.
 
  
