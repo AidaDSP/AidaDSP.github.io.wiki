@@ -4,7 +4,8 @@
 
 Aida DSP API is an _**open source software library**_ for **Arduino** and **Energia**. 
 The purpose of this API is to free the developer from the inherent complexity of parameters
-load into Sigma DSP devices, so it is composed by a _**low level**_ and a _**high level**_.
+load into Sigma DSP devices, so that he could focus on controlling audio algorithm developed with Sigma Studio.
+The library is composed by a _**low level**_ and a _**high level**_.
 
 ![Aida DSP API Hierarchy](https://github.com/AidaDSP/AidaDSP/blob/master/Images/AidaDSPLibraryHierarchy.png)
 
@@ -50,6 +51,34 @@ void sawtooth_source(uint8_t dspAddress, uint16_t address, float frequency);
 void square_source(uint8_t dspAddress, uint16_t address, float frequency);
 void triangle_source(uint8_t dspAddress, uint16_t address, float frequency);
 ```
+
+Since some blocks require many settings to produce an output (biquad cell, dynamic processors)
+Aida DSP library has some data structures to handle all these parameters when calling APIs:
+
+```
+typedef struct compressor_t{
+  float threshold;  // Range -90/+6 [dB]
+  float ratio;      // Range 1 - 100
+  float attack;     // [dB/s]
+  float hold;       // [ms]
+  float decay;      // [dB/s]
+  float postgain;   // Range -30/+24 [dB] 
+}compressor;
+
+typedef struct equalizer_t{
+  float Q;          // Parametric, Peaking, range 0-16
+  float S;          // Slope (Shelving), range 0-2
+  float bandwidth;   // Bandwidth in octaves, range 0-11 
+  float gain;       // Range +/-15 [dB]
+  float f0;         // Range 20-20000 [Hz]
+  float boost;      // Range +/-15 [dB]
+  unsigned char type;     // See defines section...
+  unsigned char phase;    // True -> in phase (0°) False -> -180°
+  unsigned char onoff;    // False -> off True -> on
+}equalizer;
+```
+
+More on this can be found on reference example, where a complete DSP project from Sigma Studio to microcontroller's firmware is explained. 
 
 
 
