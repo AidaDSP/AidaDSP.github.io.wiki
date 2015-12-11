@@ -3,6 +3,7 @@
 1. Introduction
  1. [Aida DSP "La Prima"](https://github.com/AidaDSP/AidaDSP/wiki/Aida-DSP-%22La-Prima%22)
  2. [How it works](https://github.com/AidaDSP/AidaDSP/wiki/How-it-works)
+ 3. [Aida DSP API Overview](https://github.com/AidaDSP/AidaDSP/wiki/Aida-DSP-API)
 2. Reference Example Project
  1. [Sigma Studio Programming](https://github.com/AidaDSP/AidaDSP/wiki/Sigma-Studio-Programming)
  2. Java Header File Generator
