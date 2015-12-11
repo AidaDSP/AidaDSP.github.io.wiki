@@ -9,4 +9,8 @@ with Arduino Uno/Mega/Due and TI Launchpad (TivaC TM4C123) platforms.
 All the Aida DSP boards are equipped with a rotative **Encoder** with incorporated **Switch**, stereo audio 3.5mm Jack connectors, three jumperable **Leds** attached to DSP's _digi outs_ and a dipswitch selector for DSP **_I2C address_** configuration.
 
 More Hardware infomations in the always updated [Hardware Info Page](https://github.com/AidaDSP/AidaDSP/blob/master/Hardware/Readme.md) 
+
+In addition to the board, user have access to an **_open source library_** compatible with Arduino and Energia enviroments
+that simplify DSP control from these platforms. 
+
  
