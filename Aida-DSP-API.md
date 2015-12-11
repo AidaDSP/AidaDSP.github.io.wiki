@@ -1,6 +1,6 @@
 # Aida DSP API Overview 
 
-**NOTE**: API discussed above are subject of change since this article. 
+**NOTE**: API discussed above are subject of change since the writing of this article. 
 
 Aida DSP API is an _**open source software library**_ for **Arduino** and **Energia**. 
 The purpose of this API is to free the developer from the inherent complexity of parameters
