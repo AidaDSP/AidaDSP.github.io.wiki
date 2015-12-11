@@ -13,3 +13,4 @@
 4. Advanced Projects
 5. [Existing Products using Sigma DSP technology](https://github.com/AidaDSP/AidaDSP/wiki/Products-using-Sigma-DSP-technology)
 6. [Why?](https://github.com/AidaDSP/AidaDSP/wiki/Why%3F)
+7. [FAQ](https://github.com/AidaDSP/AidaDSP/wiki/FAQ)
