@@ -13,4 +13,13 @@ More Hardware infomations in the always updated [Hardware Info Page](https://git
 In addition to the board, user have access to an **_Open Source Library_** compatible with Arduino and Energia enviroments
 that simplify DSP control from these platforms.
 
+### Aida DSP "La Prima" Arduino Version:
+
+![Aida DSP Arduino Version](https://github.com/AidaDSP/AidaDSP/blob/master/Images/AidaDSPArduino.jpg)
+
+### Aida DSP "La Prima" TivaC TM4C123 Version:
+
+![Aida DSP Arduino Version](https://github.com/AidaDSP/AidaDSP/blob/master/Images/AidaDSPTivaC.jpg)
+
+
  
