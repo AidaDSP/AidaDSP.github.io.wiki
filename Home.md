@@ -5,7 +5,7 @@
  2. [How it works](https://github.com/AidaDSP/AidaDSP/wiki/How-it-works)
 2. Reference Example Project
  1. [Sigma Studio Programming](https://github.com/AidaDSP/AidaDSP/wiki/Sigma-Studio-Programming)
- 2. Java Header File Generator]
+ 2. Java Header File Generator
  3. [Arduino C Programming](https://github.com/AidaDSP/AidaDSP/wiki/Arduino-C-Programming)
 3. [Other Examples...](https://github.com/AidaDSP/AidaDSP/wiki/Examples)
  1. [Templates](https://github.com/AidaDSP/AidaDSP/tree/master/Software/Examples)
