@@ -13,6 +13,6 @@
  2. [Tutorials](https://github.com/AidaDSP/AidaDSP/tree/master/Software/Examples)
 4. Advanced Projects
 5. [Existing Products using Sigma DSP technology](https://github.com/AidaDSP/AidaDSP/wiki/Products-using-Sigma-DSP-technology)
-6. [Expected Performances](https://github.com/AidaDSP/AidaDSP/wiki/Performance)
+6. [Expected Performance](https://github.com/AidaDSP/AidaDSP/wiki/Performance)
 7. [Why?](https://github.com/AidaDSP/AidaDSP/wiki/Why%3F)
 8. [FAQ](https://github.com/AidaDSP/AidaDSP/wiki/FAQ)
