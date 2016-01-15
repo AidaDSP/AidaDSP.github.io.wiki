@@ -8,12 +8,11 @@
 
 **Aida DSP project** is very ambitious: let's take some time to explain it. We all think music is one of the most popular forms of art. To produce music you need hardware: let it be an instrument or an amplifier, you buy it, start to use it, study it, and then you came out with your own _creative_ interpretation. 
 
-Today many vendors produce music related gear and customers are bombarded by all type of marketing techniques. Since sound and music tastes are different from person to person, a typical marketing technique would be to let _big names_ use their
-gear so that customer is induced in thinking: if this _big name_ use it, it should be awesome sounding.
+Today too many vendors produce music related gear and customers are bombarded by all type of marketing techniques.
 
-I think instead the best of all instruments is the one you've built. Ask **_Bryan May_** ! :)
+I think instead the best of all instruments is the one you've built. :)
 
-Apart from marketing techniques, I've found this statement to be very true in many situations: you _do_ well with tools
+I've found this statement to be very true in many situations: you _do_ well with tools
 you _know_ well. What kind of audio gear you know better than the one you've built by **yourself**?
  
 It may sound a bit extreme, but today many people in music industry build their custom audio gear. If you know
