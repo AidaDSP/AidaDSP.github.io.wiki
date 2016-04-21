@@ -1,3 +1,5 @@
+Want to hack your existing board? You can still use the Arduino/Energia library with many other Sigma DSP based products. Please, support our continuos work on the Aida DSP project in some way!
+
 ### Commercial products
 
 1. [Hypex](http://www.hypex.nl/docs/DSP2W_datasheet.pdf)
