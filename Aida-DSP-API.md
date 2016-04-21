@@ -73,7 +73,7 @@ typedef struct equalizer_t{
   float f0;         // Range 20-20000 [Hz]
   float boost;      // Range +/-15 [dB]
   unsigned char type;     // See defines section...
-  unsigned char phase;    // True -> in phase (0°) False -> -180°
+  unsigned char phase;    // False -> in phase (0°) True -> -180°
   unsigned char onoff;    // False -> off True -> on
 }equalizer;
 ```
