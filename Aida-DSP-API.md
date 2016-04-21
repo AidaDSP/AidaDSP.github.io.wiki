@@ -2,7 +2,7 @@
 
 **NOTE**: API discussed above are subject of change since the writing of this article. 
 
-Aida DSP API is an _**open source software library**_ for **Arduino** and **Energia**. 
+Aida DSP API is an _**open source software library**_ for **Arduino** and **Energia** IDEs. 
 The purpose of this API is to free the developer from the inherent complexity of parameters
 load into Sigma DSP devices, so that he could focus on controlling audio algorithm developed with Sigma Studio.
 The library is composed by a _**low level**_ and a _**high level**_.
@@ -25,7 +25,7 @@ void AIDA_READ_REGISTER(uint8_t dspAddress, uint16_t address, uint8_t length, ui
 ```
 
 various functions are available on the low level to _**write**_ or _**read**_ every memory area of Sigma DSP device.
-These functions are used by the high level which communicates directly with Sigma Studio Blocks: the developer
+These functions are used by the _**high level**_ which communicates directly with Sigma Studio Blocks: the developer
 can use high level functions to set a _DC value_, read _audio signal level_ with a _readback_ cell, change the _frequency_ of a _tone source_ or change complex parameters of a _parametric equalizer_.
 
 From developer point of view these functions match Sigma Studio Blocks available in the program:
