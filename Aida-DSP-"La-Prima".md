@@ -10,8 +10,8 @@ All the Aida DSP boards are equipped with a rotative **Encoder** with incorporat
 
 More Hardware infomations in the always updated [Hardware Info Page](https://github.com/AidaDSP/AidaDSP/blob/master/Hardware/Readme.md) 
 
-In addition to the board, user have access to an **_Open Source Library_** compatible with Arduino and Energia enviroments
-that simplify DSP control from these platforms. Instead of write functions to write and read parameters to the DSP, the Aida DSP user can take advantage of the available [library]([Arduino/Energia Libraries](https://github.com/AidaDSP/AidaDSP/tree/master/Software/Libraries)), focusing on the final result. 
+In addition to the board, user have access to an [**_Open Source Library_**]([Arduino/Energia Libraries](https://github.com/AidaDSP/AidaDSP/tree/master/Software/Libraries)) compatible with Arduino and Energia enviroments
+that simplify DSP control from these platforms. Instead of write functions to write and read parameters to the DSP, the Aida DSP user can take advantage of the available library, focusing on the final result. 
 
 
 
