@@ -4,14 +4,15 @@
 
 Aida DSP is board built around ADAU1701 DSP from Analog Devices. This DSP is part of large family of programmable DSPs
 called Sigma DSP.
-Aida DSP's lead software developer had coded a library targeting Arduino Uno/Mega/Due and Stellaris/TivaC with
-the aim of simplify programmer's Job when trying to control Sigma DSP chips from a microcontroller.
+Aida DSP's existing library runs on Arduino Uno/Mega/Due and Energia (TM4C123) and can
+simplify a lot the programmer's job when trying to control Sigma DSPs from a microcontroller.
 
 Aida DSP API library is supporting now ADAU170x and ADAU144x, the little and the beast! 
 The library is composed by 2 files: AidaDSP.cpp and AidaDSP.h. This is a library written for Arduino/Energia enviroments
 and uses a modified custom version of I2C library. 
 
-[Aida DSP API](https://github.com/AidaDSP/AidaDSP/tree/master/Software/Libraries/Arduino/Aida)
+* [Aida DSP library for Arduino](https://github.com/AidaDSP/AidaDSP/tree/master/Software/Libraries/Arduino/Aida)
+* [Aida DSP library for Energia](https://github.com/AidaDSP/AidaDSP/tree/master/Software/Libraries/Energia/Aida)
 
 [Modified I2C library](https://github.com/AidaDSP/AidaDSP/tree/master/Software/Libraries/Arduino/WireMod)
 
@@ -29,11 +30,10 @@ there is a menu utility called _export system files_ that saves on your computer
 of your Sigma Studio project. This file is very important: when the user created his algorithm he picked from Sigma Studio
 library some _processing blocks_ or _cells_. These _cells_ are for example an **equalizer** or a **volume control**.
 Every _cell_ has its own _address_ giving the microcontroller the possibility of modifying _cell_ parameters while audio
-algorithm is running (i.e. DSP program).
+algorithm is running (DSP program).
 
-Aida DSP's software application developer had coded a Java utility called **AidaDSPHeaderFileGenerator**: this program
-is a tool which converts .xml Sigma Studio files in header file ready to be included in a microcontroller code and
-called AidaFW.h
+We've made a Java utility called **AidaDSPHeaderFileGenerator**: this program
+is a tool which converts .xml Sigma Studio files in C header file (**.h**) ready to be included in a microcontroller code and called AidaFW.h
 
 You can find this useful tool [here](https://github.com/AidaDSP/AidaDSP/tree/master/Software/Java/AidaHeaderFileGenerator/bin)
 
