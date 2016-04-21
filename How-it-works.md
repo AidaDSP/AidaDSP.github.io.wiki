@@ -12,9 +12,12 @@ The library is composed by 2 files: AidaDSP.cpp and AidaDSP.h. This is a library
 and uses a modified custom version of I2C library. 
 
 * [Aida DSP library for Arduino](https://github.com/AidaDSP/AidaDSP/tree/master/Software/Libraries/Arduino/Aida)
+* [Modified I2C library for Arduino](https://github.com/AidaDSP/AidaDSP/tree/master/Software/Libraries/Arduino/WireMod)
 * [Aida DSP library for Energia](https://github.com/AidaDSP/AidaDSP/tree/master/Software/Libraries/Energia/Aida)
+* [Modified I2C library for Energia (TM4C123)](https://github.com/AidaDSP/AidaDSP/tree/master/Software/Libraries/Energia/WireMod)
 
-[Modified I2C library](https://github.com/AidaDSP/AidaDSP/tree/master/Software/Libraries/Arduino/WireMod)
+**IMPORTANT NOTES**
+Modified I2C libraries and all the files in them must be copied inside existing folder in installation directory of the Arduino/Energia IDEs. 
 
 When working with Sigma DSP ICs, programmer has to write his DSP program (Audio processing algorithm) with
 Sigma Studio, an IDE which features graphical programming. 
