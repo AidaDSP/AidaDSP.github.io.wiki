@@ -13,7 +13,7 @@
  3. Java Header File Generator
  4. [Arduino C Programming](https://github.com/AidaDSP/AidaDSP/wiki/Arduino-C-Programming)
  5. Let's listen to the results...
-3. [Other Examples...](https://github.com/AidaDSP/AidaDSP/wiki/Examples)
+3. Other Examples...
  1. [Templates](https://github.com/AidaDSP/AidaDSP/tree/master/Software/Examples)
  2. [Tutorials](https://github.com/AidaDSP/AidaDSP/tree/master/Software/Examples)
 4. Advanced Projects
