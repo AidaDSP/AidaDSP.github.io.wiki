@@ -6,7 +6,7 @@
 2. Usage
  1. [How it works](https://github.com/AidaDSP/AidaDSP/wiki/How-it-works)
  2. [Aida DSP API Overview](https://github.com/AidaDSP/AidaDSP/wiki/Aida-DSP-API)
- 3. ...
+ 3. [Install libraries and dependencies](https://github.com/AidaDSP/AidaDSP/wiki/Install-libraries)
 2. Reference Example Project
  1. What we're going to realize in this example?
  2. [Sigma Studio Programming](https://github.com/AidaDSP/AidaDSP/wiki/Sigma-Studio-Programming)
