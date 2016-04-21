@@ -1,7 +1,7 @@
 # Performance and hardware considerations
 
 **Aida DSP** is based on **ADAU1701** processor produced by Analog Devices Inc.
-Don't be fooled by slow clock speed or available ram. this DSP thanks to its architecture can outperforms
+Don't be fooled by its slow clock speed or available ram. this DSP thanks to its architecture can outperforms
 an ARM processor running at 10x of its clock speed. This little beast is a perfect balance of processing
 capabilities and power consumption. 
 
