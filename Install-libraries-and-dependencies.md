@@ -9,4 +9,4 @@ Please note that for Energia the procedure is the same.
  * **Arduino Uno/Mega/Etc...** C:\arduino-1.6.0\hardware\arduino\avr\libraries  
 All you have to do is substitute all the files inside Wire folder with the ones provided in our repo in the folder _**WireMod**_. You can make a backup of previous files but don't leave them inside the folder. Wire library has been modified to be compatible 100% with previous one, just backup these files to be sure you'll find them in future. 
 4. Now to check that everything is working open one of our [examples](https://github.com/AidaDSP/AidaDSP/tree/master/Software/Examples) with your IDE and compile it! You should
-see no errors or warnings. If you experience problems contact me at max@aidadsp.com
+see no errors or warnings. If you experience problems contact me at max@aidadsp.com.
