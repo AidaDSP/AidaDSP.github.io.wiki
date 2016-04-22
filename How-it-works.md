@@ -78,7 +78,7 @@ The second function, `program_download`, is called after _RESET_ signal goes _hi
 download the DSP program previously developed in Sigma Studio to DSP _everytime_ board is powered or after a reset.
 At the time of writing, the DSP program is saved in microcontroller's _flash_ memory.  
 
-
+You may be interested in a complete guide on [how to create an audio project from _**Sigma Studio**_ to Arduino _**code**_](https://github.com/AidaDSP/AidaDSP/wiki/Reference-example-introduction). 
 
 
  
