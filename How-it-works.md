@@ -16,7 +16,7 @@ and uses a modified custom version of I2C library.
 * [Aida DSP library for Energia](https://github.com/AidaDSP/AidaDSP/tree/master/Software/Libraries/Energia/Aida)
 * [Modified I2C library for Energia (TM4C123)](https://github.com/AidaDSP/AidaDSP/tree/master/Software/Libraries/Energia/WireMod)
 
-### **IMPORTANT NOTES**
+**IMPORTANT NOTES**
 You can find complete guide on how to install these custom I2C libraries [here](https://github.com/AidaDSP/AidaDSP/wiki/Install-libraries-and-dependencies). 
 
 When working with Sigma DSP ICs, programmer has to write his DSP program (Audio processing algorithm) with
