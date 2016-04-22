@@ -17,7 +17,7 @@ and uses a modified custom version of I2C library.
 * [Modified I2C library for Energia (TM4C123)](https://github.com/AidaDSP/AidaDSP/tree/master/Software/Libraries/Energia/WireMod)
 
 **IMPORTANT NOTES**
-Modified I2C libraries and all the files in them must be copied inside existing _**Wire**_ folder in installation directory of the Arduino/Energia IDEs. 
+You can find complete guide on how to install these custom I2C libraries [here](https://github.com/AidaDSP/AidaDSP/wiki/Install-libraries-and-dependencies). 
 
 When working with Sigma DSP ICs, programmer has to write his DSP program (Audio processing algorithm) with
 Sigma Studio, an IDE which features graphical programming. 
