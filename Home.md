@@ -8,7 +8,7 @@
  2. [Aida DSP API Overview](https://github.com/AidaDSP/AidaDSP/wiki/Aida-DSP-API)
  3. [Install libraries and dependencies](https://github.com/AidaDSP/AidaDSP/wiki/Install-libraries-and-dependencies)
 2. Reference Example Project
- 1. What we're going to realize in this example?
+ 1. [Introduction - what we're going to realize in this example?](https://github.com/AidaDSP/AidaDSP/wiki/Reference-example-introduction)
  2. [Sigma Studio Programming](https://github.com/AidaDSP/AidaDSP/wiki/Sigma-Studio-Programming)
  3. Java Header File Generator
  4. [Arduino C Programming](https://github.com/AidaDSP/AidaDSP/wiki/Arduino-C-Programming)
