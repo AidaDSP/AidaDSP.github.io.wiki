@@ -1,6 +1,6 @@
 # How it works
 
-![Aida DSP block diagram](https://github.com/AidaDSP/AidaDSP/blob/master/Images/AidaDSPblockdiagram.png)
+![Aida DSP block diagram](https://github.com/AidaDSP/AidaDSP/blob/master/Images/HowItWorks.jpg)
 
 Aida DSP is board built around ADAU1701 DSP from Analog Devices. This DSP is part of large family of programmable DSPs
 called Sigma DSP.
