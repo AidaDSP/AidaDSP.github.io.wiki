@@ -23,5 +23,5 @@ that simplify DSP control from these platforms. Instead of write functions to wr
 
 ![Aida DSP Arduino Version](https://github.com/AidaDSP/AidaDSP/blob/master/Images/AidaDSPTivaC.jpg)
 
-
+**Where to BUY:** [Tindie](https://www.tindie.com/products/MaxAidaDSP/aida-dsp/) and [Aida DSP Store](http://www.aidadsp.com/#!/STORE)
  
