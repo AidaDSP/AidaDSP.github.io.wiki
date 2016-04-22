@@ -36,7 +36,7 @@ Every _cell_ has its own _address_ giving the microcontroller the possibility of
 algorithm is running (DSP program).
 
 We've made a Java utility called **AidaDSPHeaderFileGenerator**: this program
-is a tool which converts .xml Sigma Studio files in C header file (**.h**) ready to be included in a microcontroller code and called AidaFW.h
+is a tool which converts .xml Sigma Studio files in C header file (**.h**) ready to be included in a microcontroller code and called _**AidaFW.h**_
 
 You can find this useful tool [here](https://github.com/AidaDSP/AidaDSP/tree/master/Software/Java/AidaHeaderFileGenerator/bin)
 
