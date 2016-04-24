@@ -78,11 +78,7 @@ typedef struct equalizer_t{
 }equalizer;
 ```
 
-More on this can be found on reference example, where a complete DSP project from Sigma Studio to microcontroller's firmware is explained. 
-
-
-
-
+More on this can be found on reference example, where a [complete DSP project from Sigma Studio to microcontroller's firmware is explained](https://github.com/AidaDSP/AidaDSP/wiki/Reference-example-introduction).
 
 
 
