@@ -70,11 +70,11 @@ void loop()
 
 This sketch basically call two functions of Aida DSP API: `InitAida();` and `program_download();`.
 
-The first function is called to configure _RESET_ and _SBOOT_ pins as well as I2C port. In this function
+The first function, `InitAida();` is called to configure _RESET_ and _SBOOT_ pins as well as I2C port. In this function
 also _ENCODER_ interrupts are configured: this generally change from board to board but with AidaDSP API
 programmer doen't have to take care of. 
 
-The second function, `program_download`, is called after _RESET_ signal goes _high_: its purpose's to 
+The second function, `program_download();`, is called after _RESET_ signal goes _high_: its purpose's to 
 download the DSP program previously developed in Sigma Studio to DSP _everytime_ board is powered or after a reset.
 At the time of writing, the DSP program is saved in microcontroller's _flash_ memory.  
 
