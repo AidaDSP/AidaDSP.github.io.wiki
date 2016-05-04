@@ -13,6 +13,7 @@ an _**Arduino Uno/Mega/Due**_.
 Figure 2. Aida DSP mounted on Arduino
 
 Two **versions** of this reference project will be realized: one running at **48kHz**, and the other at **96kHz**.
-All the files related to the project are available [here](https://github.com/AidaDSP/AidaDSP/wiki/Reference-example-introduction)
+
+* All the files related to the project are available [here](https://github.com/AidaDSP/AidaDSP/wiki/Reference-example-introduction)
 
 [**Next**: Sigma Studio Programming](https://github.com/AidaDSP/AidaDSP/wiki/Sigma-Studio-Programming)
