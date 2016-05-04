@@ -10,4 +10,6 @@ Figure 1. Cambridge equalizer UAD
 All the hardware required is an _**Aida DSP**_ board (which has an **encoder** mounted on it) and 
 an _**Arduino Uno/Mega/Due**_.
 
-Figure 2. Aida DSP mounted on Arduino 
+Figure 2. Aida DSP mounted on Arduino
+
+[**Next**: Sigma Studio Programming](https://github.com/AidaDSP/AidaDSP/wiki/Sigma-Studio-Programming)
