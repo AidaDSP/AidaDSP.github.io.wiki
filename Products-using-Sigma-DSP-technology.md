@@ -10,5 +10,5 @@ Want to hack your existing board? You can still use the Arduino/Energia library 
 1. [Elektor DSP Board]
 2. [Free DSP]
 3. [DSP 01 Hackaday]
-4. [Aida DSP](https://www.facebook.com/AidaDSPProject/)
+4. [Aida DSP "La Prima"](https://www.facebook.com/AidaDSPProject/)
 5. ...
