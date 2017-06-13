@@ -9,7 +9,7 @@ with Arduino platforms.
 
 ![Aida DSP](https://github.com/AidaDSP/AidaDSP/blob/master/Images/bottom.png)
 
-**Where to BUY:** [Tindie](https://www.tindie.com/products/MaxAidaDSP/aida-dsp-la-prima/)
+**Where to BUY:** [Tindie](https://www.tindie.com/products/Maxdsp/aida-dsp-arduino-shield/)
 
 ### HW Informations:
 
