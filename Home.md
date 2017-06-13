@@ -2,7 +2,7 @@
 
 1. Introduction
  1. [Why?](https://github.com/AidaDSP/AidaDSP/wiki/Why%3F)
- 2. [Aida DSP "La Prima"](https://github.com/AidaDSP/AidaDSP/wiki/Aida-DSP-Shield)
+ 2. [Aida DSP "Shield"](https://github.com/AidaDSP/AidaDSP/wiki/Aida-DSP-%22Shield%22)
 2. Usage
  1. [How it works](https://github.com/AidaDSP/AidaDSP/wiki/How-it-works)
  2. [Aida DSP API Overview](https://github.com/AidaDSP/AidaDSP/wiki/Aida-DSP-API)
