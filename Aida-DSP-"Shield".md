@@ -5,7 +5,7 @@ with Arduino platforms.
 
 ### Aida DSP "Shield" for Arduino:
 
-![Aida DSP](https://github.com/AidaDSP/AidaDSP/blob/master/Images/top.png)
+![Aida DSP](https://github.com/AidaDSP/AidaDSP/blob/master/Images/AidaDSP_VB3_1.bmp)
 
 ![Aida DSP](https://github.com/AidaDSP/AidaDSP/blob/master/Images/bottom.png)
 
