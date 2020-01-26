@@ -2,7 +2,7 @@
 
 1. Introduction
  1. [Why?](Why%3F)
- 2. [Aida DSP "Shield"](Aida-DSP-Arduino-Shield)
+ 2. [Aida DSP Arduino Shield](Aida-DSP-Arduino-Shield)
 2. Usage
  1. [How it works](How-it-works)
  2. [Aida DSP API Overview](Aida-DSP-API)
