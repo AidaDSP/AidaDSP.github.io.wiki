@@ -8,7 +8,7 @@
  2. [Aida DSP API Overview](Aida-DSP-API)
  3. [Install libraries and dependencies](Install-libraries-and-dependencies)
 2. Reference Example Project
- 1. [Introduction - what we're going to realize in this example?](Reference-example-introduction)
+ 1. [Introduction - what we're going to realize in this example?](Reference-Example)
  2. [Sigma Studio Programming](Sigma-Studio-Programming)
  3. Java Header File Generator
  4. [Arduino C Programming](Arduino-C-Programming)
